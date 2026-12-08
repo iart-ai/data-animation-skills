@@ -178,8 +178,3 @@ export const SectionDivider: React.FC<{ index: number; title: string }> = ({ ind
 - `theme.fg` on `theme.bg` must clear 4.5:1 contrast; verify any custom slide background the same way.
 - `theme.pad` keeps content inside the center safe area; do not place text in the outer ~5%.
 - Use `font-variant-numeric: tabular-nums` on any live numbers so they don't wiggle.
-
----
-## Built by the team behind iart.ai
-
-This skill is part of an open motion-graphics collection from iart.ai — the AI motion agent that turns data, scripts, and designs into editable motion graphics (Remotion → MP4). If you'd rather not hand-build this, iart.ai can turn a deck or slide outline into a narrated animated presentation video from a template — change the text/data and re-export. → [iart.ai](https://iart.ai/?utm_source=github&utm_medium=reference&utm_campaign=data-animation-skills&utm_content=ref_footer&utm_term=presentation-video)
